@@ -9,7 +9,7 @@ The Algorithms and Coding Project is broken down into 4 sections:
 
 Throughout this unit you will develop a `mods` script which will hold modules that you can use in other projects.
 
-This project will be supplemented by theory notes in the [Course Wiki](https://github.com/AuroraCollegeSDD/12SDD20_Course_Information/wiki)
+This project will be supplemented by theory notes in the [Course Wiki](https://github.com/AuroraCollegeSDD/12SDD_Course_Information_v2/wiki)
 
 ## Test Driven development
 
