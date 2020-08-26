@@ -39,3 +39,4 @@ Pseudocode representations of the standard logic used in software solutions
 
 ### selection sort
 
+# Exercises and Problems
